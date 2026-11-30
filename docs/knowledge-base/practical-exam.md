@@ -467,6 +467,7 @@ Booking then runs through the school. DEKRA states that *"Die Terminvereinbarung
 DEKRA e.V. Dresden is the *Technische Prüfstelle* covering Berlin; TÜV Rheinland is the other. Fees are identical at both (§11).
 
 Caveats on this table:
+
 - **Addresses agree across both source files**, which is reassuring. **Coordinates do not** — the two files give materially different lat/lng for Reinickendorf and Tempelhof, and `ar-exams-practical.json` marks its own coordinates as street-level estimates. I have therefore omitted coordinates; treat any you find as approximate.
 - The opening hours and telephone numbers come from a **Berlin driving-school page, not from DEKRA or TÜV**. ⚠️ unverified; they are also theory-exam hours, not practical.
 - `ar-exams-practical.json` states there are **more Berlin *Prüfstellen* than those it lists**, and flags the complete list as an open question. `practical-exam.json` separately flags whether DEKRA's Vulkanstraße 65 site in Lichtenberg plays any role in driving exams — only Ferdinand-Schultze-Str. 65 is confirmed as a *Prüfstelle*.

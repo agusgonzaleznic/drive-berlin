@@ -73,10 +73,10 @@ npm run test:contrast # run this separately, see the note underneath
 
 Two things to expect:
 
-* **The course walkthrough total moves by a few checks between runs.** The mock exam composes a
+- **The course walkthrough total moves by a few checks between runs.** The mock exam composes a
   fresh 30-question paper each time, and the number of per-question assertions varies with it. Any
   non-zero `failed` count is a real failure.
-* **Browser suites drive your system Chrome through `playwright-core`**, so there is no 300 MB
+- **Browser suites drive your system Chrome through `playwright-core`**, so there is no 300 MB
   browser download. They also disable the HTTP cache over CDP, because stale ES modules once made a
   fixed bug look unfixed.
 
@@ -112,23 +112,23 @@ and a lower tier never overrides a higher one:
 
 Rules that follow from that hierarchy:
 
-* **Quote statutory text verbatim in German rather than paraphrasing it.** Paraphrase is where
+- **Quote statutory text verbatim in German rather than paraphrasing it.** Paraphrase is where
   errors enter. Cite the paragraph you actually read, and if you cannot tell whether a provision is
   *Satz 3* or *Satz 4*, cite the *Absatz* rather than guessing the sentence number.
-* **Link to the specific provision or page, not a site homepage**, and make sure the source actually
+- **Link to the specific provision or page, not a site homepage**, and make sure the source actually
   states the corrected value. For a statute, the consolidated text on gesetze-im-internet.de is the
   ideal link, for example `https://www.gesetze-im-internet.de/fev_2010/__29.html`.
-* **A tier 4 source alone is not sufficient** for a legal claim, a deadline or a statutory fee. It
+- **A tier 4 source alone is not sufficient** for a legal claim, a deadline or a statutory fee. It
   is acceptable for a provider's own price or opening hours, and it must be marked as unverified
   where it is used.
-* **Claims that cannot be confirmed against a primary source do not ship.** Mark them
+- **Claims that cannot be confirmed against a primary source do not ship.** Mark them
   **⚠️ unverified** at the point of use, or leave them out. Do not quietly downgrade a sourced
   number to a plausible one.
-* **The app is built to show nothing rather than an unsourced number.** For example
+- **The app is built to show nothing rather than an unsourced number.** For example
   `licenceClock()` returns `null` and the UI stays silent when no recognition period can be sourced
   for a licence country. Preserve that behaviour. Never add a fallback default to make a screen look
   complete.
-* **Re-check dates.** Every document in `docs/knowledge-base/` is stamped with the date its sources
+- **Re-check dates.** Every document in `docs/knowledge-base/` is stamped with the date its sources
   were read. If you are updating a claim, update the stamp, and say in the pull request which date
   you read the source on. (Fees and waiting times change constantly, so the date matters.)
 
@@ -147,11 +147,11 @@ link, and the date you read the source.
 
 When you fill it in:
 
-* **Say where the claim appears**: a file path, a screen, or both. For example `src/data/rules.json`,
+- **Say where the claim appears**: a file path, a screen, or both. For example `src/data/rules.json`,
   or `docs/knowledge-base/prerequisites.md`, or "the Journey view, phase 2, first-aid task".
-* **Give the highest-tier source you can reach**, and flag the tier of every further source. If a
+- **Give the highest-tier source you can reach**, and flag the tier of every further source. If a
   source is commercial or journalistic, say so.
-* **If you cannot find a primary source but you are fairly sure something is wrong, open a
+- **If you cannot find a primary source but you are fairly sure something is wrong, open a
   [bug report](https://github.com/agusgonzaleznic/drive-berlin/issues/new/choose) describing the
   doubt instead**, rather than filling the source field with a guess. Flagging an uncertain claim is
   useful on its own.
@@ -168,23 +168,23 @@ render nothing.
 
 Deliberately boring, and that is a feature:
 
-* **Vanilla ES modules.** No framework, no bundler, no transpiler, no JSX.
-* **Hand-written CSS with custom properties.** No preprocessor, no utility framework. Design tokens
+- **Vanilla ES modules.** No framework, no bundler, no transpiler, no JSX.
+- **Hand-written CSS with custom properties.** No preprocessor, no utility framework. Design tokens
   live in `src/css/base.css`.
-* **Zero runtime dependencies, and please keep it that way.** The only dev dependency is
+- **Zero runtime dependencies, and please keep it that way.** The only dev dependency is
   `playwright-core`. A pull request that adds a runtime dependency, or that fetches script, CSS or a
   font from a CDN, needs a very strong argument and will usually be declined. Third-party assets are
   vendored into `src/assets/` on purpose, so that the CSP's `script-src` gains no new origin and no
   external host can substitute hostile code or observe visitors. Until a visitor opts in to
   analytics, map tiles are the sole third-party request.
-* **Keep files under 500 lines.** Split by responsibility if you are approaching it.
-* **Match the surrounding code.** Naming, comment density and idiom should be indistinguishable
+- **Keep files under 500 lines.** Split by responsibility if you are approaching it.
+- **Match the surrounding code.** Naming, comment density and idiom should be indistinguishable
   from the file you are editing. Engine functions carry a `CONTRACT` JSDoc block stating what
   callers may rely on. If you change one, update the contract and the matching assertions in
   `tests/`.
-* **Pure logic stays in `src/js/engine/`** and touches no DOM. That is what makes it unit-testable
+- **Pure logic stays in `src/js/engine/`** and touches no DOM. That is what makes it unit-testable
   without a browser.
-* **No emoji in rendered UI.** `tests/emojiscan.mjs` enforces this. Use the vendored Lucide icons
+- **No emoji in rendered UI.** `tests/emojiscan.mjs` enforces this. Use the vendored Lucide icons
   or the inline SVG sign set.
 
 ## Accessibility
@@ -192,34 +192,34 @@ Deliberately boring, and that is a feature:
 **Contrast is measured, not eyeballed.** `npm run test:contrast` computes real WCAG 1.4.3 ratios and
 touch-target sizes in a live browser on every screen.
 
-* **Do not regress it.** If you change a colour, a token, an opacity or a control size, run the
+- **Do not regress it.** If you change a colour, a token, an opacity or a control size, run the
   contrast suite and report the result.
-* Note that `--line-control` exists solely so focusable control borders clear 3:1 for WCAG 1.4.11.
+- Note that `--line-control` exists solely so focusable control borders clear 3:1 for WCAG 1.4.11.
   Do not repurpose it.
-* Opacity-based `:disabled` styling is banned here. It measured 2.78:1 once, below AA, so disabled
+- Opacity-based `:disabled` styling is banned here. It measured 2.78:1 once, below AA, so disabled
   controls now have an explicit skin.
-* **Respect `prefers-reduced-motion`.** Every animation must be disabled or reduced under it, and
+- **Respect `prefers-reduced-motion`.** Every animation must be disabled or reduced under it, and
   `npm run test:a11y` checks this. The celebration and confetti layers are included.
-* Keep the app usable by keyboard alone, and keep the responsive layout working down to 390 px.
+- Keep the app usable by keyboard alone, and keep the responsive layout working down to 390 px.
 
 ## Proposing a change
 
 The shared contributing guide says to open an issue first for anything bigger than a small fix. For
 this project the forms to use are:
 
-* **Bug report** for anything broken.
-* **Incorrect information** for a wrong legal fact, fee, deadline or procedure. See
+- **Bug report** for anything broken.
+- **Incorrect information** for a wrong legal fact, fee, deadline or procedure. See
   [reporting a wrong fact](#reporting-a-wrong-fact). A source link is required.
-* **Feature request** for new functionality.
+- **Feature request** for new functionality.
 
 ### Hard non-goals
 
 These are architectural commitments rather than a backlog. A proposal that needs any of them will be
 declined regardless of merit:
 
-* **No backend and no server-side state.** Local-first is the privacy guarantee.
-* **No accounts, no sign-in and no cloud sync.**
-* **No build step, no bundler and no runtime dependencies.** The app must keep running unbuilt,
+- **No backend and no server-side state.** Local-first is the privacy guarantee.
+- **No accounts, no sign-in and no cloud sync.**
+- **No build step, no bundler and no runtime dependencies.** The app must keep running unbuilt,
   straight from a static file server.
 
 Also out of scope: a German-language UI, since English-language access is the entire point, and the
@@ -233,17 +233,17 @@ required for each one, and the app shows nothing rather than an unsourced number
 
 ### What to put in a bug report
 
-* **The route** in the address bar if you know it (for example `#/exam`), and numbered steps to
+- **The route** in the address bar if you know it (for example `#/exam`), and numbered steps to
   reproduce.
-* **Browser and operating system**, with version numbers, and say if you are on a phone. For
+- **Browser and operating system**, with version numbers, and say if you are on a phone. For
   example "Firefox 141 on macOS 15.6" or "Chrome 139 on Android 15".
-* **Whether it still happens after clearing `localStorage`.** This matters a lot. All state lives in
+- **Whether it still happens after clearing `localStorage`.** This matters a lot. All state lives in
   your own browser, so corrupt or outdated saved progress is a real failure mode, and it points at a
   completely different bug from a broken view. **Export your progress first if you want to keep
   it.** Then clear storage from your browser devtools, under Application or Storage, and reload.
-* **Console errors.** Open your browser devtools, go to the Console tab, reload, and paste anything
+- **Console errors.** Open your browser devtools, go to the Console tab, reload, and paste anything
   red, with the full stack trace if there is one. This is usually the single most useful detail.
-* Anything else that helps: screenshots, a redacted progress export, the screen width if it looks
+- Anything else that helps: screenshots, a redacted progress export, the screen width if it looks
   like a layout problem, and whether you have `prefers-reduced-motion` enabled.
 
 Wrong legal information goes to the Incorrect information form instead, and security problems never
@@ -251,24 +251,24 @@ go in a public issue (see the shared security policy).
 
 ## Writing style
 
-* **The content is written for English speakers**, since English-language access to this process is
+- **The content is written for English speakers**, since English-language access to this process is
   the entire point of the project. German terms appear as terms of art, italicised on first use,
   with a translation and a glossary entry.
-* **Use British English spelling** throughout, matching the existing documents. So "licence" for the
+- **Use British English spelling** throughout, matching the existing documents. So "licence" for the
   noun, "recognised", "organisation", "metre".
-* Be direct and specific. State the number, the section of law, and the address. Avoid marketing
+- Be direct and specific. State the number, the section of law, and the address. Avoid marketing
   language, and avoid hedging where a primary source is clear.
-* **Do not use em dashes in prose.** Split the sentence, or use a comma or a colon instead. This
+- **Do not use em dashes in prose.** Split the sentence, or use a comma or a colon instead. This
   applies to documentation, code comments and UI copy alike. `npm run check:links` enforces it for
   `README.md`, this page and `security-posture.md`.
 
 ## Commit hygiene
 
-* **Do not add `Co-Authored-By` trailers, and do not add AI-tool attribution lines** such as
+- **Do not add `Co-Authored-By` trailers, and do not add AI-tool attribution lines** such as
   "Generated with" or "Co-Authored-By: an AI assistant" to commits. `Co-Authored-By` carries
   authorship meaning under git and GitHub convention, and a tool is a facilitator rather than an
   author. Use whatever tools you like, and leave them out of the commit trailer.
-* Branch off `main`.
+- Branch off `main`.
 
 ## Licensing of contributions
 
@@ -336,11 +336,11 @@ more useful than a ticked box that is not quite true.** Copy it into the pull re
 
 ### What to put in the pull request
 
-* **What changed and why.** Link the issue it closes, for example "Closes #12". For a factual
+- **What changed and why.** Link the issue it closes, for example "Closes #12". For a factual
   correction, say what the old claim was.
-* **Test output.** Paste the summary lines. For example:
+- **Test output.** Paste the summary lines. For example:
 
-  ```
+  ```text
   npm test          → 82 passed, 0 failed
   test:browser      → 34 checks, 0 console errors
   test:course       → 481 checks, 0 failed
@@ -349,6 +349,6 @@ more useful than a ticked box that is not quite true.** Copy it into the pull re
   test:contrast     → all text passes  (or: not run, no visual change)
   ```
 
-* **Screenshots**, before and after, for anything visual. Include a 390 px width shot if the layout
+- **Screenshots**, before and after, for anything visual. Include a 390 px width shot if the layout
   changed.
-* **Notes for the reviewer.** Anything you are unsure about, or deliberately left out of scope.
+- **Notes for the reviewer.** Anything you are unsure about, or deliberately left out of scope.

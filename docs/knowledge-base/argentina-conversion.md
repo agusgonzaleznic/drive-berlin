@@ -182,9 +182,11 @@ The entitlement revives only when the German Führerschein is **physically hande
 **Prerequisites:** Hauptwohnsitz in Berlin (done); *„Persönliche Vorsprache ist erforderlich."* There is **no online or postal route**. FAO (Führerschein Antrag Online) covers only Ersterteilung, Erweiterung and B197 — not Umschreibung; ⚠️ this is an argument from absence on LABO's own FAO page (confidence: medium), so it is worth one question to your Fahrschule.
 
 ### 0. Before anything: verify the two killer conditions
+
 Confirm (a) the expiry date of your Argentine licence and that it will still be valid at application, and (b) that your **first** Argentine licence was issued while you were resident in Argentina, with documentary proof (§ 31 Abs. 3, § 29 Abs. 3 Nr. 2 FeV). Nothing else is worth spending money on until these are settled.
 
 ### 1. Order the translation
+
 Certified translation of the Spanish licence, ideally with **Klassifizierung** (mapping the Argentine category onto German classes). ADAC is the route the authority and schools recommend: online via the ADAC-Shop with photos of both sides, collection at a chosen branch after 5–7 working days, open to non-members; or in person. Alternatives: a court-sworn translator ([justiz-uebersetzer.de](https://www.justiz-uebersetzer.de/)) or an official body of Argentina.
 
 Berlin's rule is conditional: a translation is required only where the licence is *„nicht in deutscher **oder englischer** Sprache"* — Spanish qualifies, so yes — and *„Ob eine Übersetzung … erforderlich ist, entscheidet im Zweifel die Fahrerlaubnisbehörde. Die Übersetzung wird dann bei der Bearbeitung des Antrages nachgefordert."* Technically you may file without it, but **processing does not begin until the file is complete and paid** (LABO: *„Voraussetzung für die Bearbeitung von Anträgen ist, dass der Führerscheinbehörde alle notwendigen Unterlagen vorliegen und alle Gebühren entrichtet wurden"*). With an eight-week queue, order the translation the day you book the appointment. Note: *„Klassifizierung"* appears nowhere on Berlin's checklist — it is ADAC's framing, and authorities may or may not want it.
@@ -192,11 +194,13 @@ Berlin's rule is conditional: a translation is required only where the licence i
 **No apostille or legalisation is required.** Not on Berlin's checklist and not required by §§ 29–31 FeV. Do not pay for one unless LABO asks.
 
 ### 2. One appointment, three checklist items
+
 Book a **9 × 45 min first-aid course that includes the eye test and paper biometric photos**. Erste Hilfe Station runs it in **English** and in **Spanish** at Berliner Stadtmission, Frankfurter Allee 96, 10247 Berlin (backyard, entrance via Müggelstraße) — advertised at **59,99 €** *"including free eye test & free photos"*, English courses Saturday/Sunday/Wednesday; bring glasses or contact lenses for the eye test and ID. ⚠️ These are vendor self-claims (the site says *"All offers are not-binding and noncommittal"*) and the claimed Senate certification was not independently checked against a register. What the law requires is § 19 FeV (recognised provider) and § 12 Abs. 2 FeV (amtlich anerkannte Sehteststelle) — verify the provider holds both.
 
 ⚠️ Stadt Köln accepts only in-person first-aid courses (*„Wir akzeptieren grundsätzlich nur Nachweise über Erste-Hilfe-Schulungen, die in Präsenz durchgeführt worden sind"*). Berlin's page is silent — **confirm before paying for an online course**.
 
 ### 3. Choose the Fahrschule AND the Prüfstelle — before the appointment
+
 The form requires *„Name des Inhabers und Anschrift der Fahrschule sowie Name und Anschrift der Prüfstelle"*, and Berlin warns: *„Nach Erhalt der Prüfungszulassung ist ein Wechsel der Prüfstelle nicht mehr möglich."* So decide three things now:
 
 - **Which Prüfstelle** (DEKRA or TÜV; both operate in Berlin, same fee) — and **ask it whether it can give you a Spanish/English theory slot**, because you cannot change it later.
@@ -204,6 +208,7 @@ The form requires *„Name des Inhabers und Anschrift der Fahrschule sowie Name 
 - **Manual or automatic — settle this now.** § 17a Abs. 1 Satz 1 FeV: *„Wird die Prüfungsfahrt auf einem Kraftfahrzeug mit Automatikgetriebe durchgeführt, ist die Fahrerlaubnis auf das Führen von Kraftfahrzeugen mit Automatikgetriebe zu beschränken."* **§ 17a is not switched off by § 31 Abs. 2.** Taking the cheaper, easier automatic exam therefore yields a German class B restricted to automatics (code 78). Escaping that afterwards needs Schlüsselzahl 197, which under § 17a Abs. 3–4 requires a Bescheinigung nach Anlage 7 FahrschAusbO — real, paid manual training, entered within one year — or a further practical exam in a manual under Abs. 2. Berlin also notes that B197 can only be applied for online in an Ersterteilung, and that code-78 holders can have 197 entered only *„im Rahmen eines Umtausches"*. Conversely, § 31 Abs. 1 Satz 5 FeV: if your Argentine licence is itself restricted to vehicles without a clutch pedal, the German licence must be restricted to match. Changing the Prüfauftrag from Schaltung to Getriebeautomatik later is a separate procedure.
 
 ### 4. Book the Bürgeramt appointment — Berlin-wide
+
 File at a **Bürgeramt**. The LABO FAQ says *„Anträge auf Umschreibung sind ausschließlich im Bürgeramt zu stellen"* (last updated 03.09.2025), while service.berlin.de says *„Der Antrag kann bei jeder der nachfolgend genannten Behörden gestellt werden"* and lists 59 bookable locations — 58 Bürgerämter **plus** the LABO Fahrerlaubnisbehörde, Puttkamerstr. 16–18. ⚠️ These are two official Berlin sources in conflict; booking a **Bürgeramt satisfies both readings**. If only a LABO slot is offered, confirm via 115 first.
 
 **There is no district restriction:** *„Sie können diese Dienstleistung auch berlinweit in Anspruch nehmen."* Use the Berlin-wide calendar (the *Termin buchen* button on the 327537 page) or phone **(030) 115**, which can book on your behalf and offers some English support. Availability varies sharply between offices — outer districts (Spandau, Marzahn, Reinickendorf, Märkisches Viertel, Bohnsdorf) are usually much better than the central ones. **Booking city-wide is the cheapest available speed-up. Do not wait for a slot in your own district.**
@@ -232,6 +237,7 @@ You must also sign the **renunciation declaration** under § 21 Abs. 2 Satz 3 Fe
 **Pay 45,10 €** (+ 5,31 € if you opt for Direktversand). Missing documents *may* be submitted later (*„Sollten Ihnen bei der Antragstellung Unterlagen fehlen, können Sie diese nachreichen"*) — but see step 1: an incomplete file does not start the clock.
 
 ### 6. Wait for the Prüfauftrag
+
 LABO decides, then issues a **Prüfauftrag** and sends it directly to the named Prüfstelle (§ 22 Abs. 4 FeV; the prepared Führerschein goes to the Prüfstelle too, which is why the LABO backlog gates everything downstream). You do **not** book the exams yourself; your Fahrschule books both against the Prüfauftrag.
 
 **Berlin backlog, checked 2026-08-04 (Stand: 04.08.2026)** — [Aktuelle Bearbeitungsstände](https://www.berlin.de/labo/mobilitaet/aktuelles/aktuelle-bearbeitungsstaende-736453.php):
@@ -253,11 +259,13 @@ LABO decides, then issues a **Prüfauftrag** and sends it directly to the named 
 Use this time to study the theory catalogue in Spanish, Italian or English and to take refresher lessons (lawful throughout — StVG § 2 Abs. 15).
 
 ### 7. Theory exam, then practical exam
+
 Theory first: § 17 Abs. 1 Satz 5 FeV allows the practical only after the theory is passed. **Do not ask for both on the same day** — the GebOSt preamble to Nr. 402: *„In den Fällen, in denen der Termin für den theoretischen und praktischen Teil der Prüfung auf Antrag des Bewerbers auf einen Tag festgesetzt wird, der Bewerber jedoch den theoretischen Teil der Prüfung nicht besteht, wird für beide Prüfungsteile die volle Gebühr erhoben."* Failing theory would then also cost you the full 109,10 € practical fee. A no-show without adequate excuse likewise costs the full fee (DEKRA requires a sick note within five days as a rule).
 
 § 17 Abs. 3 FeV: the practical exam is taken at your place of main residence — i.e. **in Berlin**.
 
 ### 8. The second in-person appointment — LABO handover
+
 Most process maps miss this. **There are two appointments, not one.** After passing the practical you hold a Prüfbescheinigung, which is not a driving entitlement. Book an appointment with the **Fahrerlaubnisbehörde (LABO), Puttkamerstr. 16–18, 10969 Berlin**, on **(030) 90269-2300** or via the berlin.de contact form (Mon–Thu 07:00–14:00, Fri 07:00–12:00, appointment-only, no walk-ins). Bring the **original Prüfbescheinigung** and the **original Argentine licence**. You surrender the Argentine licence and receive the **vorläufige Fahrberechtigung**.
 
 LABO is unambiguous that this is not a Bürgeramt matter: for handover after an EU/EEA or Drittstaat Umschreibung *„Zuständig ist **ausschließlich die Fahrerlaubnisbehörde**"*, and *„Der Kartenführerschein wird Ihnen in der Regel anschließend innerhalb von 10 Werktagen postalisch an Ihre Meldeadresse zugestellt."* (Generic Berlin text saying "any Bürgeramt can hand over a licence" does **not** govern this service.)
@@ -330,6 +338,7 @@ What *is* different: no mandatory training, no mandatory lessons, no Ausbildungs
 **Languages — a statutory entitlement, not a courtesy.** Anlage 7 Nr. 1.3 FeV sets German as the default and then, *„Abweichend von Satz 1"*, permits exactly **twelve** foreign languages: **Englisch, Französisch, Griechisch, Italienisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Kroatisch, Spanisch, Türkisch, Hocharabisch**. Spanish, Italian and English are all available, all at the same fee (DEKRA prices the item as *"Theorieprüfung (Gruppenprüfung) in Deutsch oder Fremdsprachen"*). If a Prüfstelle hesitates, cite Anlage 7 Nr. 1.3 FeV via § 16 Abs. 2 FeV.
 
 Two limits nobody mentions:
+
 - **Audio support over headphones is legally German-only.** Sitting the exam in Spanish gets you Spanish *questions* but no Spanish audio.
 - **The only interpreter admitted is a sign-language interpreter for deaf candidates.** Anlage 7 provides no general interpreter, and a VG Berlin ruling (reported 2011) confirmed no interpreter in the theory exam — the twelve translations are the accommodation.
 
