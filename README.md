@@ -323,7 +323,7 @@ control borders clear 3:1 (WCAG 1.4.11).
 
 The static files are safe to serve as-is. Two protections can only come from response headers:
 
-```
+```text
 Content-Security-Policy: frame-ancestors 'none'
 X-Frame-Options: DENY
 X-Content-Type-Options: nosniff
@@ -440,7 +440,7 @@ that you name the creator, link the licence, and **state whether you changed any
 
 Reusing the content? This satisfies it:
 
-```
+```text
 Content adapted from "Führerschein Hero" by Agustin Gonzalez Nicolini
 (https://github.com/agusgonzaleznic/drive-berlin),
 licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
