@@ -786,7 +786,7 @@ Carry these as questions to ask, not gaps to guess at.
 | Fahrschule 123 (EN) — practical test procedure | https://www.fahrschule-123.de/en/driving-licence-training/driving-test/practical-driving-test/procedure/ | No |
 | Fahrschule Rausch (EN) — practical examination (55 min / min 30 min driving) | https://www.fahrschule-rausch.de/en/practice/practical-examination | No |
 | deutsch-im-alltag.com — *Fahranweisungen in der Fahrprüfung* | https://www.deutsch-im-alltag.com/fahranweisungen-in-der-fahrpruefung | No |
-| german-driving-licence.com — examiner terms with English | https://www.german-driving-licence.com/terms | No |
+| german-driving-licence.com: examiner terms with English (page removed, archived copy of 19.08.2025) | https://web.archive.org/web/20250819125451/https://www.german-driving-licence.com/terms | No |
 | vistas.de — average number of driving lessons, 2025 | https://vistas.de/allgemein/alltagsorganisation-lifehacks/wie-viele-fahrstunden-braucht-man-fuer-den-fuehrerschein-2025/ | No |
 | drivegermany.de — *Prüfauftrag* validity claim (secondary, conflicting) | https://drivegermany.de/pruefung-fuehrerschein-regeln-ablauf/ | No |
 | Settle in Berlin — licence guide (**contains the incorrect claim that the theory exam must be in German**, and an unverified 42 % fail rate) | https://www.settle-in-berlin.com/german-drivers-license-test-driving-school-berlin/ | No |
